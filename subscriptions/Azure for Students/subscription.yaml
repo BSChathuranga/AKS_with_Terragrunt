@@ -1,0 +1,4 @@
+state_subscription : eec25e39-1aed-44cc-82a3-37fe24cf44b6
+state_resource_group : terraform-state
+state_storage_account : k8sbcstatestorages
+subscription_id: eec25e39-1aed-44cc-82a3-37fe24cf44b6
